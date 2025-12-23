@@ -1,0 +1,5 @@
+{
+  "name": "ChromaKey Pro",
+  "description": "A powerful, client-side image editing tool that removes specific colors from images to create transparency, featuring adjustable tolerance and edge smoothing.",
+  "requestFramePermissions": []
+}
